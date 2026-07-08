@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "repo": "hcompress-win-plugins",
+  "description": "hcompress Windows 插件社区 — 官方和社区插件索引",
+  "plugins": [
+    {
+      "name": "BWTTransform",
+      "type": "transform",
+      "version": "1.0.0",
+      "author": "hcompress",
+      "description": "Burrows-Wheeler变换 — 后缀数组排序，相同字符聚类，为MTF铺路",
+      "file": "bwt_transform.py",
+      "size_kb": 5,
+      "dependencies": ["MTFTransform"],
+      "tags": ["数据结构", "后缀数组", "变换"]
+    },
+    {
+      "name": "MTFTransform",
+      "type": "transform",
+      "version": "1.0.0",
+      "author": "hcompress",
+      "description": "自组织Move-to-Front列表 — 连续相同字符转小整数，配合BWT大幅提升Huffman压缩率",
+      "file": "mtf_transform.py",
+      "size_kb": 3,
+      "dependencies": [],
+      "tags": ["数据结构", "自组织列表", "变换"]
+    },
+    {
+      "name": "AESEncrypt",
+      "type": "extension",
+      "version": "1.0.0",
+      "author": "hcompress",
+      "description": "AES-256-CBC加密插件 — 压缩后用密码保护数据安全（纯标准库，无需第三方依赖）",
+      "file": "aes_encrypt.py",
+      "size_kb": 4,
+      "dependencies": [],
+      "tags": ["安全", "加密", "AES"]
+    },
+    {
+      "name": "CompressionReport",
+      "type": "compress_hook",
+      "version": "1.0.0",
+      "author": "hcompress",
+      "description": "压缩报告生成器 — 输出JSON/HTML格式的压缩分析报告（频率分布、编码表、耗时）",
+      "file": "compression_report.py",
+      "size_kb": 3,
+      "dependencies": [],
+      "tags": ["报告", "分析", "工具"]
+    }
+  ]
+}
