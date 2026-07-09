@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repo": "hcompress-win-plugins",
   "description": "hcompress Windows 插件社区 — 官方和社区插件索引",
   "plugins": [
@@ -26,6 +26,39 @@
       "tags": ["数据结构", "自组织列表", "变换"]
     },
     {
+      "name": "TransformHub",
+      "type": "transform",
+      "version": "1.0.0",
+      "author": "hcompress",
+      "description": "Transform扩展坞 — 1个插口承载多个普通变换插件，链式调用。将子插件放入配置文件即可自动加载",
+      "file": "transform_hub.py",
+      "size_kb": 5,
+      "dependencies": [],
+      "tags": ["扩展坞", "变换", "系统"]
+    },
+    {
+      "name": "FilterHub",
+      "type": "filter",
+      "version": "1.0.0",
+      "author": "hcompress",
+      "description": "Filter扩展坞 — 1个插口承载多个普通过滤插件，链式调用。将子插件放入配置文件即可自动加载",
+      "file": "filter_hub.py",
+      "size_kb": 5,
+      "dependencies": [],
+      "tags": ["扩展坞", "过滤器", "系统"]
+    },
+    {
+      "name": "LegacyModePlugin",
+      "type": "hook",
+      "version": "1.0.0",
+      "author": "hcompress",
+      "description": "老电脑兼容模式 — ≤2核CPU自动跳过BWT/MTF重计算变换，限制单核并行，防止低配电脑卡死",
+      "file": "legacy_mode.py",
+      "size_kb": 2,
+      "dependencies": [],
+      "tags": ["兼容性", "老电脑", "性能"]
+    },
+    {
       "name": "AESEncrypt",
       "type": "extension",
       "version": "1.0.0",
@@ -38,7 +71,7 @@
     },
     {
       "name": "CompressionReport",
-      "type": "compress_hook",
+      "type": "hook",
       "version": "1.0.0",
       "author": "hcompress",
       "description": "压缩报告生成器 — 输出JSON/HTML格式的压缩分析报告（频率分布、编码表、耗时）",
