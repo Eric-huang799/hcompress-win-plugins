@@ -15,26 +15,15 @@
       "tags": ["数据结构", "后缀数组", "自组织列表", "变换"]
     },
     {
-      "name": "TransformHub",
-      "type": "transform",
-      "version": "1.0.0",
+      "name": "TransformHub / FilterHub / CodecHub / ... 七合一扩展坞",
+      "type": "hub",
+      "version": "2.0.0",
       "author": "hcompress",
-      "description": "Transform扩展坞 — 1个插口承载多个普通变换插件",
-      "file": "transform_hub.py",
-      "size_kb": 5,
+      "description": "7个扩展坞合一 — Transform(5槽)/Filter(4)/Codec(1)/Checksum(1)/IO(1)/Splitter(3)/Matcher(3)，不同用途不同槽数",
+      "file": "generic_hub.py",
+      "size_kb": 9,
       "dependencies": [],
-      "tags": ["扩展坞", "变换", "系统"]
-    },
-    {
-      "name": "FilterHub",
-      "type": "filter",
-      "version": "1.0.0",
-      "author": "hcompress",
-      "description": "Filter扩展坞 — 1个插口承载多个普通过滤插件",
-      "file": "filter_hub.py",
-      "size_kb": 5,
-      "dependencies": [],
-      "tags": ["扩展坞", "过滤器", "系统"]
+      "tags": ["扩展坞", "系统"]
     },
     {
       "name": "LegacyModePlugin",
