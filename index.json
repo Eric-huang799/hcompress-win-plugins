@@ -8,33 +8,11 @@
       "type": "transform",
       "version": "1.0.0",
       "author": "hcompress",
-      "description": "BWT+MTF联合变换 — 后缀数组聚类后自组织列表转小整数，一个插件占用单槽，大幅提升Huffman压缩率",
+      "description": "BWT+MTF联合变换 — 后缀数组聚类后自组织列表转小整数，一个插件占用单槽",
       "file": "bwt_mtf_transform.py",
       "size_kb": 6,
       "dependencies": [],
       "tags": ["数据结构", "后缀数组", "自组织列表", "变换"]
-    },
-    {
-      "name": "BWTTransform",
-      "type": "transform",
-      "version": "1.0.0",
-      "author": "hcompress",
-      "description": "Burrows-Wheeler变换 — 后缀数组排序，相同字符聚类",
-      "file": "bwt_transform.py",
-      "size_kb": 5,
-      "dependencies": [],
-      "tags": ["数据结构", "后缀数组", "变换"]
-    },
-    {
-      "name": "MTFTransform",
-      "type": "transform",
-      "version": "1.0.0",
-      "author": "hcompress",
-      "description": "自组织Move-to-Front列表 — 连续相同字符转小整数",
-      "file": "mtf_transform.py",
-      "size_kb": 3,
-      "dependencies": [],
-      "tags": ["数据结构", "自组织列表", "变换"]
     },
     {
       "name": "TransformHub",
